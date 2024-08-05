@@ -1,6 +1,6 @@
 Pulse Detector is a python class for detecting subpulses in a pulse. Generally a user creates an instance of a detector for a specific pulse type, and then calls the methods `detect_frequency` and `detect_time` to detect subpulses for individual pulses generated with the same parameters.
 
-The detection algorithm works as such: First it finds the maximum value of the pulse intensity, then it selects a range of points around this maximum value to do a least squares fit to a gaussian with formula $A*e^(-Bx^2)$. This gaussian is recorded as a subpulse and is subtracted from the signal. These steps are repeated until an index is repeated, the highest point is below the cuttoff value, or the number of recorded subpulses would exceed the maximum number given.
+The detection algorithm works as such: First it finds the maximum value of the pulse intensity, then it selects a range of points around this maximum value to do a least squares fit to a gaussian with formula $A*exp(-Bx^2)$. This gaussian is recorded as a subpulse and is subtracted from the signal. These steps are repeated until an index is repeated, the highest point is below the cuttoff value, or the number of recorded subpulses would exceed the maximum number given.
 
 ### Inputs
 * time_axis: A full time axis, such as one returned by `get_time_domain` from the `fel_pulse` class
