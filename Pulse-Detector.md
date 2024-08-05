@@ -15,3 +15,5 @@ Inputs:
 * max_freq_subpulses: The length of the returned array containing the frequency subpulse information
 *max_time_subpulses: The length of the returned array containing the time subpulse information
 *cutoff: (default 0.1), The fraction of the peak of the average pulse intensity at which to stop looking for subpulses
+
+Usage:
