@@ -1,0 +1,1 @@
+Pulse Detector is a python class for detecting subpulses in a pulse. Generally a user creates an instance of a detector for a specific pulse type, and then calls the methods 
