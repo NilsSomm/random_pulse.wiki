@@ -1,6 +1,6 @@
 Pulse Detector is a python class for detecting subpulses in a pulse. Generally a user creates an instance of a detector for a specific pulse type, and then calls the methods `detect_frequency` and `detect_time` to detect subpulses for individual pulses generated with the same parameters.
 
-The detection algorithm works as such: First it finds the maximum value of the pulse intensity, then it selects a range of points around this maximum value to do a least squares fit to a gaussian. This gaussian is recorded as a subpulse and is subtracted from the signal. These steps are repeated until an index is repeated, the highest point is below the cuttoff value, or the number of recorded subpulses would exceed the maximum number given.
+The detection algorithm works as such: First it finds the maximum value of the pulse intensity, then it selects a range of points around this maximum value to do a least squares fit to a gaussian with formula $\sqrt{3x-1}+(1+x)^2$. This gaussian is recorded as a subpulse and is subtracted from the signal. These steps are repeated until an index is repeated, the highest point is below the cuttoff value, or the number of recorded subpulses would exceed the maximum number given.
 
 ### Inputs
 * time_axis: A full time axis, such as one returned by `get_time_domain` from the `fel_pulse` class
@@ -16,4 +16,8 @@ The detection algorithm works as such: First it finds the maximum value of the p
 * max_time_subpulses: The length of the returned array containing the time subpulse information
 * cutoff: (default 0.1), The fraction of the peak of the average pulse intensity at which to stop looking for subpulses
 
-### Usage
+### Output
+To detect subpulses, simply call `detect_frequency` or `detect_time`, and pass the signal corresponding to what was input as `frequency_axis` or `time_axis`. An array of shape (n, 3) is returned, where n is the maximum number of subpulses specified. Each element of this array is a group of three numbers, which are:
+0. The location of the subpulse on the axis
+1. `A` from the formula of the gaussian
+2. `B` from the formula of the gaussian
