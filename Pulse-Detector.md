@@ -4,8 +4,11 @@ The detection algorithm works as such: First it finds the maximum value of the p
 
 Inputs:
 time_axis: A full time axis, such as one returned by `get_time_domain` from the `fel_pulse` class
+
 pulse_duration: duration of the pulse in time
+
 pulse_center: Generally 0
+
 time_spacing: The difference between 2 consecutive points on the time axis. Usually use `get_time_spacing` from the `fel_pulse` class
 frequency_axis: A frequency axis, such as one returned by `get_pos_freq_domain` from the `fel_pulse` class
 bandwidth: The bandwidth of the pulse type
