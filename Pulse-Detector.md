@@ -25,3 +25,4 @@ To detect subpulses, simply call `detect_frequency` or `detect_time`, and pass t
 ### Example
 Here we use the `fel_pulse` class to generate a pulse and then use the `pulse_detector` class to detect the frequency subpulses. Then the highest peak is plotted along with the signal.
 ![example_pulse_detection](https://github.com/user-attachments/assets/2b1034b2-75c2-4537-9aa7-d9cfc566ba50)
+The rest of the detected subpulses are contained in the `detections` array. If we want to look at a different pulse (generated with the same parameters) we use the same of the subpulse detector.
