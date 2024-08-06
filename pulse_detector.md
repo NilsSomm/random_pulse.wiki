@@ -24,6 +24,34 @@ To detect subpulses, simply call `detect_frequency` or `detect_time`, and pass t
 
 ### Example
 Here we use the `fel_pulse` class to generate a pulse and then use the `pulse_detector` class to detect the frequency subpulses. Then the highest peak is plotted along with the signal.
+```
+from pulse_detector import pulse_detector
+from matplotlib import pyplot as plt
+from fel_pulse import fel_pulse
+import numpy as np
+
+#define constants
+duration = 0.5
+bandwidth = 5.5
+center = 540
+
+#create pulse
+pulse = fel_pulse(pulse_duration = duration, bandwidth = bandwidth, central_freq = center)
+
+#initialize detector
+detector = pulse_detector(pulse.get_time_domain(), duration, 0, pulse.get_time_spacing(), pulse.get_pos_freq_domain(), bandwidth, center, pulse.get_freq_spacing(), 1, 10, 10)
+
+#detect frequency subpulses
+detections = detector.detect_frequency(pulse.get_pos_freq_series())
+
+#plot the frequency signal
+domain = pulse.get_pos_freq_domain()
+plt.plot(domain, np.square(np.abs(pulse.get_pos_freq_series())))
+
+#plot the first detected pulse, which will be the highest peak
+plt.plot(domain, detections[0,1] * np.exp(-detections[0,2] * np.square(domain - detections[0,0])))
+plt.xlim(left = 530, right = 550)
+```
 ![example_pulse_detection](https://github.com/user-attachments/assets/2b1034b2-75c2-4537-9aa7-d9cfc566ba50)
 
 The rest of the detected subpulses are contained in the `detections` array. If we want to look at a different pulse (generated with the same parameters) we use the same of the subpulse detector.
