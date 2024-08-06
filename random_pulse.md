@@ -1,3 +1,5 @@
+The `random_pulse` class generates fel pulses using random numbers. It is NOT recommended to use this class. Instead it is recommended to use the `fel_pulse` class as a wrapper for this class.
+
 ### Inputs:
 * Amplitude: The peak amplitude that the random numbers are generated at
 * freq_sample_start: The frequency (ev) to start assigning random numbers to the frequencies
