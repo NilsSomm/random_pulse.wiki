@@ -54,4 +54,4 @@ plt.xlim(left = 530, right = 550)
 ```
 ![example_pulse_detection](https://github.com/user-attachments/assets/2b1034b2-75c2-4537-9aa7-d9cfc566ba50)
 
-The rest of the detected subpulses are contained in the `detections` array. If we want to look at a different pulse (generated with the same parameters) we use the same of the subpulse detector.
+The rest of the detected subpulses are contained in the `detections` array. If we want to look at a different pulse (generated with the same parameters) we use the same subpulse detector.
