@@ -71,8 +71,7 @@ t_end = int((domain_len/2) + (zoom_range / time_spacing))
 plt.plot(time_domain[t_start:t_end], time_series[t_start:t_end])
 plt.plot(time_domain[t_start:t_end], time_envelope[t_start:t_end])
 ```
-![The plotted time series of generated pulse with a line for the envelope plotted as well]
-![example_time_zoomout](https://github.com/user-attachments/assets/70829c2b-2d0a-47ae-874d-0c54ce5b27dd)
+![The plotted time series of generated pulse with a line for the envelope plotted as well](https://github.com/user-attachments/assets/70829c2b-2d0a-47ae-874d-0c54ce5b27dd)
 
 
 In blue is the time signal, and in orange is the envelope. If we again zoom by lowering the variable `zoom_range` to 0.5 we can see the oscillations of the time signal inside the envelope.
