@@ -18,7 +18,7 @@ The detection algorithm works as such: First it finds the maximum value of the p
 
 ### Output
 To detect subpulses, simply call `detect_frequency` or `detect_time`, and pass the signal corresponding to what was input as `frequency_axis` or `time_axis`. An array of shape (n, 3) is returned, where n is the maximum number of subpulses specified. Each element of this array is a group of three numbers, which are:
-1. The location of the subpulse on the axis
+1. The central time or frequency of the subpulse on the axis
 2. `A` from the formula of the gaussian
 3. `B` from the formula of the gaussian
 
