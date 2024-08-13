@@ -5,7 +5,7 @@
 * `bandwidth`: Width of the FWHM of the average intensity envelope of the frequency signal. eV in 'si' unit set.
 * `central_freq`: Central frequency of the frequency signal. eV in 'si' unit set
 * `amplitude`: Height factor of the signal
-* `freq_spacing_factor`: Defines frequency spacing by the formula frequency spacing = freq_spacing_factor*2*pi/pulse_duration. Should be set to at most 0.02. The smaller the more points, but the longer it takes to generate the pulse.
+* `freq_spacing_factor`: Defines frequency spacing by the formula frequency spacing = freq_spacing_factor * 2 * pi/pulse_duration. Should be set to at most 0.02. The smaller the more points, but the longer it takes to generate the pulse.
 * `units_in`: Input units, 'si' or 'au'.
 * `units_out`: Output units, 'si' or 'au'
 
