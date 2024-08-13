@@ -74,4 +74,5 @@ plt.plot(time_domain[t_start:t_end], time_envelope[t_start:t_end])
 
 In blue is the time signal, and in orange is the envelope. If we again zoom by lowering the variable `zoom_range` to 0.5 we can see the oscillations of the time signal inside the envelope.
 
-![A more zoomed in version of the previous plot, now there are visible distinct oscillations in the pulse](https://github.com/user-attachments/assets/dd41b6b5-99aa-4190-93d3-5c92d96bf11a)
+![A more zoomed in version of the previous plot, now there are visible distinct oscillations in the pulse](https://github.com/user-attachments/assets/6deeeaf0-891d-4e4d-9efb-06cb42d33333)
+
